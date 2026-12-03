@@ -58,3 +58,8 @@ Original code in this repository is licensed under the [MIT License](LICENSE).
 Individual study tracks may follow external educational references. When those
 references or their licenses are not listed in this main README, the respective
 track documentation will identify them.
+
+The Raspberry Pi 4 study track (rpi4-osdev) follows the
+[`sypstraw/rpi4-osdev`](https://github.com/sypstraw/rpi4-osdev) tutorial,
+released under the [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/)
+license. Credit belongs to its original author and contributors.
