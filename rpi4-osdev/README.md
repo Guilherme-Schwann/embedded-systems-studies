@@ -16,6 +16,16 @@ Raspberry Pi 4 Model B.
 This directory will grow incrementally with source code and short bring-up
 notes for each completed stage.
 
+## Environment
+
+From the repository root, open a shell with the ARM64 cross-compiler available:
+
+```bash
+make
+```
+
+Run `exit` to leave the study shell.
+
 ## Reference
 
 Based on the [`sypstraw/rpi4-osdev`](https://github.com/sypstraw/rpi4-osdev)
